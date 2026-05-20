@@ -41,4 +41,4 @@ e colar códigos.
 
 ## 📫 Contato
 
-- LinkedIn: [em breve]
+- LinkedIn: www.linkedin.com/in/bmiguel-dev
