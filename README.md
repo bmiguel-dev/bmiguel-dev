@@ -1,44 +1,39 @@
 # Olá, me chamo Breno Miguel 👋
 
-Tenho 18 anos, sou estudante universitário de Sistemas de 
-Informação no IFES(Instituto Federal do Espírito Santo),
-aprovado pelo Enem com início no segundo semestre de 2026.
-Após ter conquistado minha aprovação comecei a programar do
-zero de forma autodidata e agora estou construindo meu portfólio
-antes mesmo das aulas começarem, para acelerar meu processo de
-aprendizado e de profissionalização.
+Tenho 19 anos e sou estudante de **Sistemas de Informação no IFES** (Instituto Federal do Espírito Santo — 2º período), com foco em **Desenvolvimento Backend** e **Automação de Sistemas**. 
+
+Comecei a programar de forma autodidata antes mesmo do início da graduação e hoje projeto e coloco em produção APIs assíncronas, chatbots comerciais e integrações financeiras, aplicando arquitetura em camadas, bancos de dados relacionais, cache em memória e containerização.
 
 ---
 
-## 🛠️ Tecnologias que estou usando
+## 🛠️ Stack Tecnológica
 
-- Python
-- Git e GitHub
-- Em breve: FastAPI, SQLite, PostgreSQL
+- **Linguagens:** Python (Assíncrono / POO), SQL
+- **Frameworks & Bibliotecas:** FastAPI, aiogram, Pydantic, HTTPX, psycopg3
+- **Bancos de Dados & Cache:** PostgreSQL, Redis, JSON
+- **APIs & Integrações:** APIs REST, Webhooks, Mercado Pago (PIX), Evolution API (WhatsApp), Telegram Bot API, Google Sheets API
+- **Infraestrutura & Ferramentas:** Docker, Docker Compose, Git, GitHub, Railway, Render
 
 ---
 
-## 🚀 Projetos
+## 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Status |
-|---|---|---|
-| [FinPy](https://github.com/bmiguel-dev/finpy) | Sistema financeiro em Python com arquitetura em camadas | ✅ Em evolução |
+| :--- | :--- | :---: |
+| **VIPBot** | Sistema assíncrono de gestão de assinaturas e grupos VIP no Telegram com pagamentos via Mercado Pago (PIX), idempotência no Redis, painel administrativo e relatórios no Google Sheets. | 🚧 Em desenvolvimento |
+| [**Oficinabot**](https://github.com/bmiguel-dev/botoficina) | Bot comercial assíncrono para WhatsApp voltado a oficinas e autopeças, com identificação de placas, interpretação inteligente de peças, cálculo automatizado de orçamentos, cache em Redis e PostgreSQL. | ✅ Concluído |
+| [**FinPy**](https://github.com/bmiguel-dev/FinPy) | Sistema financeiro em Python estruturado com Programação Orientada a Objetos (POO), arquitetura em camadas e persistência de dados. | ✅ Concluído |
 
 ---
 
-## 📈 Minha jornada
+## 📈 Minha Jornada
 
-Parti do zero absoluto apenas de forma autodidata com vídeos no
-youtube e muita vontade em aprender e em poucos meses já tenho
-um sistema financeiro modularizado com POO, controllers, services
-models e persistência em JSON. O próximo passo é transformar
-esse sistema em uma API REST com FastAPI e banco de dados real,
-aprimorando ainda mais minhas habilidades em python, e deixando
-meu projeto ainda mais completo e profissional, sem apenas copiar
-e colar códigos.
+Parti do zero de forma autodidata antes de ingressar no IFES e dei meus primeiros passos construindo o **FinPy**, onde consolidei fundamentos de Programação Orientada a Objetos, modularização e arquitetura em camadas. 
+
+Desde então, evoluí para o desenvolvimento de sistemas backend completos e assíncronos em produção — saindo da persistência local para arquiteturas reais com **FastAPI**, **PostgreSQL**, **Redis**, **Docker** e integrações com gateways de pagamento e mensageria. Paralelamente, complemento minha base técnica com pensamento analítico e comunicação desenvolvidos em pesquisas científicas premiadas e lideranças acadêmicas.
 
 ---
 
 ## 📫 Contato
 
-- LinkedIn: www.linkedin.com/in/bmiguel-dev
+- **LinkedIn:** [linkedin.com/in/bmiguel-dev](https://www.linkedin.com/in/bmiguel-dev)
